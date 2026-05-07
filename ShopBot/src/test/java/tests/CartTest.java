@@ -10,18 +10,10 @@ public class CartTest extends BaseTest {
 
     @Test
     public void verifyCartBadgeCount() {
-
         LoginPage loginPage = new LoginPage(driver);
-
-        loginPage.login(
-                "standard_user",
-                "secret_sauce");
-
-        ProductsPage productsPage =
-                new ProductsPage(driver);
-
+        loginPage.login("standard_user", "secret_sauce");
+        ProductsPage productsPage = new ProductsPage(driver);
         productsPage.addFirstProduct();
-
         Assert.assertEquals(
                 productsPage.getCartCount(),
                 "1");
