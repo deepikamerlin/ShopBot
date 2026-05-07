@@ -1,0 +1,25 @@
+<!DOCTYPE suite SYSTEM
+        "https://testng.org/testng-1.0.dtd">
+
+<suite name="ShopBot Suite" parallel="tests"
+       thread-count="2">
+
+    <listeners>
+        <listener class-name="listeners.TestListener"/>
+    </listeners>
+
+    <test name="Automation Tests">
+
+        <classes>
+
+            <class name="tests.LoginTest"/>
+            <class name="tests.ProductTest"/>
+            <class name="tests.CartTest"/>
+            <class name="tests.CheckoutTest"/>
+            <class name="tests.ProblemUserTest"/>
+
+        </classes>
+
+    </test>
+
+</suite>
