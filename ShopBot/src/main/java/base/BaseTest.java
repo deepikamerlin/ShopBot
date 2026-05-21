@@ -7,14 +7,21 @@ import utils.ConfigReader;
 import utils.DriverFactory;
 
 public class BaseTest {
+
     protected WebDriver driver;
+
     @BeforeMethod
     public void setup() {
+
         driver = DriverFactory.initializeDriver();
-        driver.get(ConfigReader.getProperty("baseUrl"));
+
+        driver.get(
+                ConfigReader.getProperty("baseUrl"));
     }
+
     @AfterMethod
     public void tearDown() {
+
         if (driver != null) {
             driver.quit();
         }
