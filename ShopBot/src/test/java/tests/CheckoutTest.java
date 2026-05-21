@@ -4,7 +4,7 @@ import base.BaseTest;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 import pages.*;
-import org.openqa.selenium.TimeoutException.*;
+
 public class CheckoutTest extends BaseTest {
 
     @Test
@@ -24,8 +24,14 @@ public class CheckoutTest extends BaseTest {
 
         productsPage.clickCart();
 
+        System.out.println("URL after cart click = "
+                + driver.getCurrentUrl());
+
         CartPage cartPage =
                 new CartPage(driver);
+
+        System.out.println("Product visible = "
+                + cartPage.isProductDisplayed());
 
         cartPage.clickCheckout();
 
@@ -37,10 +43,16 @@ public class CheckoutTest extends BaseTest {
                 "David",
                 "600001");
 
+        System.out.println("After Continue = "
+                + driver.getCurrentUrl());
+
         CheckoutCompletePage completePage =
                 new CheckoutCompletePage(driver);
 
         completePage.finishOrder();
+
+        System.out.println("After Finish = "
+                + driver.getCurrentUrl());
 
         Assert.assertEquals(
                 completePage.getConfirmationMessage(),

@@ -5,6 +5,7 @@ import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeMethod;
 import utils.ConfigReader;
 import utils.DriverFactory;
+import org.openqa.selenium.TimeoutException.*;
 
 public class BaseTest {
 

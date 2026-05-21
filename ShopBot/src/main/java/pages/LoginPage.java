@@ -14,11 +14,10 @@ public class LoginPage extends BasePage {
     public LoginPage(WebDriver driver) {
         super(driver);
     }
-
     public void login(String user, String pass) {
         type(username, user);
         type(password, pass);
-        click(loginBtn);
+        clickLogin();
     }
     public void clickLogin() {
         click(loginBtn);

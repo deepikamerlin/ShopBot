@@ -13,10 +13,10 @@ public class CheckoutPage extends BasePage {
     public CheckoutPage(WebDriver driver) {
         super(driver);
     }
-    public void enterCheckoutInfo(String fname, String lname, String zip) {
-        type(firstName, fname);
-        type(lastName, lname);
-        type(zipCode, zip);
+    public void enterCheckoutInfo(String firstNameValue, String lastNameValue, String zipCodeValue) {
+        type(firstName, firstNameValue);
+        type(lastName, lastNameValue);
+        type(zipCode, zipCodeValue);
         click(continueBtn);
     }
 }

@@ -14,11 +14,11 @@
 
         <classes>
 
-            <class name="tests.LoginTest"/>
-            <class name="tests.ProductTest"/>
             <class name="tests.CartTest"/>
             <class name="tests.CheckoutTest"/>
+            <class name="tests.LoginTest"/>
             <class name="tests.ProblemUserTest"/>
+            <class name="tests.ProductTest"/>
 
         </classes>
 

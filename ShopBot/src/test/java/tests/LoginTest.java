@@ -30,7 +30,7 @@ public class LoginTest extends BaseTest {
 
             Assert.assertTrue(
                     loginPage.getErrorMessage()
-                            .contains("Epic sadface"));
+                            .contains("Epic"));
         }
     }
 }

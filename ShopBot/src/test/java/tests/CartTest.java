@@ -48,5 +48,11 @@ public class CartTest extends BaseTest {
         Assert.assertEquals(
                 productsPage.getCartCount(),
                 "2");
+
+        CartPage cartPage = new CartPage(driver);
+
+        Assert.assertTrue(cartPage.isProductDisplayed());
+        cartPage.removeProduct();
+        cartPage.isProductDisplayed();
     }
 }
