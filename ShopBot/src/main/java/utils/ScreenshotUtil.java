@@ -15,7 +15,7 @@ import java.util.Date;
 
 public class ScreenshotUtil {
 
-    public static String captureScreenshot(
+    public static void captureScreenshot(
             WebDriver driver,
             String testName) {
 
@@ -44,9 +44,8 @@ public class ScreenshotUtil {
 
         } catch (IOException e) {
 
-            e.printStackTrace();
+            throw new RuntimeException(
+                    "Failed to save screenshot", e);
         }
-
-        return path;
     }
 }

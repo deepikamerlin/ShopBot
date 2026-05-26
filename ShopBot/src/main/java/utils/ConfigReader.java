@@ -12,7 +12,8 @@ public class ConfigReader {
             prop = new Properties();
             prop.load(fis);
         } catch (IOException e) {
-            e.printStackTrace();
+            throw new RuntimeException(
+                    "Failed to load config.properties", e);
         }
     }
     public static String getProperty(String key) {

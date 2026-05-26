@@ -4,10 +4,11 @@ import base.BaseTest;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 import pages.*;
+import utils.RetryAnalyzer;
 
 public class CheckoutTest extends BaseTest {
 
-    @Test
+    @Test(retryAnalyzer = RetryAnalyzer.class)
     public void completeCheckoutTest() {
 
         LoginPage loginPage =

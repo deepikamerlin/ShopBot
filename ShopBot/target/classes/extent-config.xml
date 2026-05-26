@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<extentreports>
+
+    <configuration>
+
+        <theme>dark</theme>
+
+        <documentTitle>
+            ShopBot Automation Report
+        </documentTitle>
+
+        <reportName>
+            Selenium Java Framework Report
+        </reportName>
+
+        <enableTimeline>true</enableTimeline>
+
+        <encoding>UTF-8</encoding>
+
+        <timeStampFormat>
+            dd-MM-yyyy HH:mm:ss
+        </timeStampFormat>
+
+    </configuration>
+
+</extentreports>
